@@ -1,0 +1,446 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Navbar */
+header {
+  background-color: #2e7d32;
+  color: white;
+  padding: 15px 0;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  margin: auto;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+}
+
+.nav-links li {
+  margin-left: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover, .nav-links .active {
+  color: #a5d6a7;
+}
+
+/* Hero Section */
+.hero {
+  background: url('../images/forest-bg.jpg') center/cover no-repeat;
+  color: white;
+  text-align: center;
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-content {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 40px;
+  border-radius: 15px;
+}
+
+.hero h2 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background-color: #66bb6a;
+  padding: 10px 20px;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #388e3c;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 10px;
+  background-color: #1b5e20;
+  color: white;
+  font-size: 14px;
+}
+
+.habits-section {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.habits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.habit-card {
+  background-color: #e8f5e9;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.habit-card h3 {
+  color: #2e7d32;
+  margin-bottom: 10px;
+}
+
+.leaderboard-section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.leaderboard-table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background: #e8f5e9;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.leaderboard-table th, .leaderboard-table td {
+  padding: 15px;
+  border-bottom: 1px solid #c8e6c9;
+}
+
+.leaderboard-table th {
+  background-color: #388e3c;
+  color: white;
+}
+
+.leaderboard-table tr:hover {
+  background-color: #c8e6c9;
+}
+
+.profile-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+}
+
+.profile-card {
+  background: #f1f8e9;
+  width: 350px;
+  padding: 30px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.profile-img {
+  width: 120px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.progress-list {
+  list-style: none;
+  margin-top: 10px;
+  text-align: left;
+}
+
+.progress-list li {
+  margin: 8px 0;
+  color: #2e7d32;
+}
+.about-section {
+  padding: 50px 20px;
+  background-color: #e8f5e9;
+}
+
+.about-content {
+  max-width: 800px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.about-content h2, .about-content h3 {
+  color: #2e7d32;
+  margin-bottom: 10px;
+}
+
+.about-content p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+/* 🌿 Auth Pages (Login / Register) */
+.login-section,
+.register-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-height: 85vh;
+  background: linear-gradient(135deg, #e6f9e9, #d4f4dd);
+  padding: 2rem;
+}
+
+.login-section h2,
+.register-section h2 {
+  font-size: 2rem;
+  color: #2b6b2b;
+  margin-bottom: 1rem;
+}
+
+.login-form,
+.register-form {
+  background: #fff;
+  padding: 2rem 2.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.login-form label,
+.register-form label {
+  font-weight: 600;
+  color: #2b6b2b;
+}
+
+.login-form input,
+.register-form input {
+  padding: 0.7rem 1rem;
+  border: 1px solid #b6e0b8;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.login-form input:focus,
+.register-form input:focus {
+  outline: none;
+  border-color: #38a169;
+  box-shadow: 0 0 5px rgba(56, 161, 105, 0.3);
+}
+
+.login-form button,
+.register-form button {
+  background: #38a169;
+  color: #fff;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.login-form button:hover,
+.register-form button:hover {
+  background: #2f855a;
+}
+
+.login-form p,
+.register-form p {
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+.login-form a,
+.register-form a {
+  color: #2f855a;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.login-form a:hover,
+.register-form a:hover {
+  text-decoration: underline;
+}
+
+/* 🌿 Profile Page */
+.profile-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 85vh;
+  background: linear-gradient(135deg, #f0fff4, #c6f6d5);
+  padding: 2rem;
+}
+
+.profile-section h2 {
+  color: #276749;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.profile-card {
+  background: #ffffff;
+  padding: 2rem 2.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 480px;
+}
+
+.profile-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.profile-card label {
+  font-weight: 600;
+  color: #2f855a;
+}
+
+.profile-card input {
+  padding: 0.7rem 1rem;
+  border: 1px solid #b6e0b8;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.profile-card input:focus {
+  outline: none;
+  border-color: #38a169;
+  box-shadow: 0 0 5px rgba(56, 161, 105, 0.3);
+}
+
+.profile-card button {
+  background-color: #38a169;
+  color: #fff;
+  padding: 0.8rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.profile-card button:hover {
+  background-color: #2f855a;
+}
+
+.profile-card #eco_points {
+  background: #f0fff4;
+  font-weight: bold;
+  color: #276749;
+  text-align: center;
+}
+
+.profile-card button:active {
+  transform: scale(0.98);
+}
+
+@media (max-width: 600px) {
+  .profile-card {
+    width: 90%;
+    padding: 1.5rem;
+  }
+}
+/* 🌿 Leaderboard Page */
+.leaderboard-section {
+  text-align: center;
+  background: linear-gradient(135deg, #e6fffa, #c6f6d5);
+  min-height: 85vh;
+  padding: 2rem;
+}
+
+.leaderboard-section h2 {
+  color: #276749;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.leaderboard-table {
+  width: 80%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.leaderboard-table th {
+  background: #38a169;
+  color: #fff;
+  padding: 1rem;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+}
+
+.leaderboard-table td {
+  padding: 0.8rem;
+  border-bottom: 1px solid #e2e8f0;
+  color: #2f855a;
+  font-weight: 500;
+}
+
+.leaderboard-table tr:nth-child(even) {
+  background: #f0fff4;
+}
+
+.leaderboard-table tr:hover {
+  background: #c6f6d5;
+  transition: 0.3s;
+}
+
+@media (max-width: 600px) {
+  .leaderboard-table {
+    width: 95%;
+    font-size: 0.9rem;
+  }
+}
+.habit-card .btn {
+  background: #2e7d32;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.habit-card .btn:hover {
+  background: #388e3c;
+}
+
